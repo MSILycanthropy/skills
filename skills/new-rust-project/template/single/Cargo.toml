@@ -1,0 +1,37 @@
+[package]
+name = "{{crate}}"
+version = "0.1.0"
+edition = "2024"
+rust-version = "{{rust_version}}"
+{{license_line}}
+description = "{{crate_description}}"
+
+[dependencies]
+thiserror = "2"
+
+[profile.dev]
+debug = "line-tables-only"
+split-debuginfo = "unpacked"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 1
+
+[lints.rust]
+# A module that needs unsafe opts in at its root, with the reason.
+unsafe_code = "deny"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+must_use_candidate = "allow"
+# STYLE.md puts no docs on functions, so these two cannot be met.
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+# Every unsafe block says why it is sound.
+undocumented_unsafe_blocks = "warn"
+# Allowed inside tests by clippy.toml.
+unwrap_used = "warn"

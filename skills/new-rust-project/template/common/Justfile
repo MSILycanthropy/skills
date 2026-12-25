@@ -1,0 +1,9 @@
+# List the recipes
+default:
+    @just --list
+
+# The AGENTS.md gate: format, lint, test
+gate:
+    cargo fmt
+    cargo clippy --all-targets -- -D warnings
+    cargo test

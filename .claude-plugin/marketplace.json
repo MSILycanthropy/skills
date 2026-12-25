@@ -1,0 +1,14 @@
+{
+  "name": "lycan",
+  "owner": {
+    "name": "Ethan Kircher"
+  },
+  "description": "My skills.",
+  "plugins": [
+    {
+      "name": "lycan-skills",
+      "source": "./",
+      "description": "My skills."
+    }
+  ]
+}

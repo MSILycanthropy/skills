@@ -1,0 +1,10 @@
+{
+  "name": "lycan-skills",
+  "version": "0.1.0",
+  "description": "My skills.",
+  "author": {
+    "name": "Ethan Kircher"
+  },
+  "repository": "https://github.com/MSILycanthropy/skills",
+  "license": "MIT"
+}

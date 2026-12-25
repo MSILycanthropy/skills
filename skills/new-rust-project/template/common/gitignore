@@ -1,0 +1,4 @@
+/target
+# Left behind by insta when a snapshot fails; review with `cargo insta review`.
+*.pending-snap
+*.snap.new

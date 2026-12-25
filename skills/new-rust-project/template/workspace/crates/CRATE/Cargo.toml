@@ -1,0 +1,13 @@
+[package]
+name = "{{crate}}"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+{{license_inherit}}
+description = "{{crate_description}}"
+
+[dependencies]
+thiserror.workspace = true
+
+[lints]
+workspace = true
